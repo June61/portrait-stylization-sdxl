@@ -1,0 +1,14 @@
+实验数据说明（自动由 prepare_experiment_data.py 生成）
+
+【人物照 data/portraits/】
+- 来源：OpenCV 官方 samples（BSD）、InsightFace 包内测试图（Apache-2.0）。
+- 数量与论文中「10 张 FFHQ」可为同一套思路：此处为便于复现的公开小样本。
+- 若学校/盲审要求真实人脸数据集，请从 FFHQ、CelebA-HQ 等按许可自行选取并替换文件名。
+
+【风格图 data/styles/】
+- 包含 OpenCV 自带的《星月夜》JPEG 及若干自然/静物图，用于测试 ControlNet+InstantStyle 流程。
+- 若需对应论文中的油画、水彩、卡通、动漫等标签，请从 WikiArt、正版截图等自行替换为同目录下的 jpg/png。
+
+【许可】
+- 请保留上述来源用于课程/毕业设计说明；商用请自行核对各仓库与作品版权。
+

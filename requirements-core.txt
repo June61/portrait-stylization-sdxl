@@ -1,0 +1,25 @@
+# Core deps for CLI: run_single, run_experiment, run_ablation
+# Also: pip install gradio  (for app.py)
+# Also: pip install insightface  (for ArcFace identity metric)
+# Slow HF downloads: set HF_HUB_DISABLE_XET=1; avoid pip package hf-xet if xet times out.
+torch>=2.0.0
+torchvision>=0.15.1
+diffusers>=0.25.1
+transformers>=4.37.1
+accelerate
+safetensors
+einops
+omegaconf
+peft
+huggingface-hub>=0.20.2
+opencv-python
+Pillow
+numpy>=1.26.4,<2
+regex>=2024
+controlnet_aux
+onnxruntime
+scikit-image
+matplotlib
+tqdm
+python-docx
+lxml

@@ -1,0 +1,42 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 生成结果（保留空目录可用 results/.gitkeep）
+results/*
+!results/.gitkeep
+
+# 本地大模型与第三方源码树（勿提交）
+models/hf_local/**/*.safetensors
+models/hf_local/**/*.bin
+models/hf_local/**/*.ckpt
+!models/hf_local/README.txt
+!models/hf_local/MISSING_WEIGHTS.txt
+models/midas/**/*.pt
+models/midas/MiDaS/
+models/clip-vit-large-patch14/*.safetensors
+models/clip-vit-large-patch14/*.bin
+models/clip-vit-large-patch14/pytorch_model.bin
+models/vendor/
+
+# 调试与临时文件
+run_single_trial*.log
+*.tmp.zip
+*.fix.zip
+THESIS_RUN_LOG.txt
+_front_dump.txt
+
+# 环境
+.venv/
+venv/
+.env
+
+# Windows / IDE
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/

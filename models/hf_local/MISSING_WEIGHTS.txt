@@ -1,0 +1,16 @@
+# 本地 models/hf_local 权重清单（更新：2026-04-02）
+
+## 已就绪
+- sdxl-base：完整
+- controlnet-canny-sdxl：完整
+- controlnet-depth-sdxl：config + diffusion_pytorch_model.fp16.safetensors + diffusion_pytorch_model.safetensors（ensure 脚本副本）
+- ip-adapter：image_encoder + ip-adapter_sdxl.bin
+
+## 与「下载文件夹」无关、跑 depth 条件时仍依赖
+- **MiDaS DPT-Large**：由 `preprocess.py` 中 `torch.hub.load("intel-isl/MiDaS", "DPT_Large")` 首次拉取，需能访问 GitHub；无缓存且断网时会报错（与 ControlNet Depth 权重是否本地无关）。
+
+## 评估用 CLIP
+- 若 `models/clip-vit-large-patch14/` 含 `model.safetensors` 与 `config.json` 则已本地；否则首次评估会访问 `openai/clip-vit-large-patch14`。
+
+## 环境变量
+- 本地 SDXL / Canny / Depth CN / IP-Adapter：`PORTRAIT_USE_LOCAL_MODELS=1`
